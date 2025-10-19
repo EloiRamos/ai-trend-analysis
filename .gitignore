@@ -147,6 +147,8 @@ Thumbs.db
 
 # Project specific
 *.log
+logs/
+reports/*.log
 output/
 results/
 temp/
