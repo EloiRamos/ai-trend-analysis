@@ -6,9 +6,13 @@
   [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
   [![CrewAI](https://img.shields.io/badge/CrewAI-0.203.1-green.svg)](https://github.com/joaomdmoura/crewAI)
   [![Nebius AI](https://img.shields.io/badge/Nebius-Qwen3--235B--A22B--Thinking--2507-orange.svg)](https://studio.nebius.ai/)
+  [![GitHub MCP](https://img.shields.io/badge/GitHub-MCP-Server-purple.svg)](https://github.com/github/github-mcp-server)
   ![Status](https://img.shields.io/badge/status-operational-brightgreen.svg)
+  ![Security](https://img.shields.io/badge/security-fortified-green.svg)
   ![Last Analysis](https://img.shields.io/badge/last%20analysis-2025--10--19-success.svg)
 </div>
+
+> 🎯 **Autonomous AI Research Platform** | 🔒 **Enterprise-Grade Security** | 🤖 **GitHub MCP Integration** | 📊 **Real-Time Trend Analysis**
 
 ---
 
@@ -44,6 +48,20 @@ Our most recent analysis identifies **Agentic AI Systems** as the next major tre
 - **Strategic Insights**: Actionable intelligence for decision-makers
 - **Future Predictions**: Timeline-based trend forecasting
 - **Risk Assessment**: Comprehensive challenge and opportunity analysis
+
+### 🔗 **GitHub MCP Server Integration**
+- **Native GitHub API Access**: Direct integration with GitHub's Model Context Protocol server
+- **Secure Authentication**: Enterprise-grade token management with environment-based configuration
+- **Repository Management**: Automated PR creation, issue tracking, and code analysis
+- **Collaborative Workflows**: Seamless integration with GitHub Actions and project management
+- **Real-time Updates**: Live synchronization with repository changes and team activities
+
+### 🛡️ **Enterprise Security Features**
+- **Zero-Trust Architecture**: No hardcoded secrets in source code
+- **Environment-Based Configuration**: Secure token storage in protected `.env` files
+- **Git Protection**: Comprehensive `.gitignore` patterns preventing accidental secret commits
+- **Process Isolation**: Docker container security with isolated token handling
+- **Audit Trail**: Complete security logging and access monitoring
 
 ---
 
@@ -138,7 +156,19 @@ graph TB
 - **Framework**: CrewAI 0.203.1
 - **AI Model**: Nebius Qwen3-235B-A22B-Thinking-2507
 - **Language**: Python 3.10+
-- **Key Dependencies**: litellm, python-dotenv, crewai
+- **MCP Integration**: GitHub MCP Server v0.18.0
+- **Containerization**: Docker with secure token isolation
+- **Key Dependencies**: litellm, python-dotenv, crewai, docker
+
+### **Security Architecture**
+```mermaid
+graph TB
+    A[GitHub MCP Server] --> B[Docker Container]
+    B --> C[Environment Variables]
+    C --> D[.env File - Secure]
+    D --> E[Token Isolation]
+    E --> F[GitHub API Access]
+```
 
 ---
 
@@ -148,12 +178,17 @@ graph TB
 crewai_starter/
 ├── 📄 main.py                    # Main application entry point
 ├── 📄 requirements.txt           # Python dependencies
-├── 📄 .env                       # Environment configuration
+├── 📄 .env                       # Environment configuration (local)
 ├── 📄 README.md                  # Project documentation
 ├── 🖼️ banner.png                 # Project banner image
 ├── 📊 ai_trend_analysis_complete.md    # Latest research results
 ├── 📊 ai_trend_analysis_results.md     # Debugging documentation
-└── 📁 .crewai_starter/           # CrewAI configuration
+├── 📁 .crewai_starter/           # CrewAI configuration
+├── 🔧 .kilocode/mcp.json         # MCP server configuration
+└── 🔒 Security:                  # Enterprise-grade security features
+    ├── Token isolation in .env
+    ├── GitHub MCP server integration
+    └── Comprehensive .gitignore protection
 ```
 
 ---
@@ -165,7 +200,22 @@ crewai_starter/
 # .env file
 NEBIUS_API_KEY=your_api_key_here
 CREWAI_TRACING_ENABLED=true
+GITHUB_TOKEN=your_github_token_here
 ```
+
+### **GitHub MCP Server Setup**
+```bash
+# The GitHub MCP server is automatically configured
+# Token is securely read from .env file via batch script
+# No manual configuration required - fully automated
+```
+
+### **Security Features**
+- **🔐 Token Protection**: GitHub tokens stored securely in environment files
+- **🚫 Git Safety**: Comprehensive `.gitignore` prevents accidental secret commits
+- **🐳 Container Security**: Docker isolation prevents token exposure in process lists
+- **🔒 Zero Hardcoded Secrets**: No credentials stored in source code
+- **📁 Protected Storage**: Sensitive files stored in secure AppData locations
 
 ### **Model Configuration**
 ```python
@@ -288,5 +338,30 @@ If you use this project in your research or publications, please cite:
 
 ⭐ **Star this repository** | 🍴 **Fork for your research** | 📢 **Share your results**
 
-*Last updated: 2025-10-19 | Analysis Status: ✅ Operational*
+*Last updated: 2025-10-19 | Analysis Status: ✅ Operational | Security: 🔒 Fortified*
+
+---
+
+## 🔄 Recent Updates & Security Enhancements
+
+### **🛡️ Security Fortification (v2.0)**
+- **🔐 GitHub Token Protection**: Removed all hardcoded tokens from source code
+- **🐳 Docker Security**: Implemented `--env-file` for secure token passing
+- **🚫 Git Safety**: Enhanced `.gitignore` to prevent accidental secret commits
+- **🔒 Process Isolation**: Eliminated token exposure in Windows Task Manager
+- **📁 Secure Storage**: Moved sensitive configurations to protected locations
+
+### **🔗 GitHub MCP Server Integration (v1.5)**
+- **🤖 Native GitHub API**: Direct integration with GitHub's MCP server
+- **⚡ Automated Setup**: Zero-configuration GitHub token management
+- **🔄 Real-time Sync**: Live repository and issue tracking
+- **🛠️ Development Tools**: Enhanced PR, issue, and collaboration workflows
+
+### **📊 Research Engine Improvements (v1.0)**
+- **🧠 Advanced AI Model**: Upgraded to Nebius Qwen3-235B-A22B-Thinking-2507
+- **📈 Enhanced Analysis**: 5-paragraph structured research format
+- **⚡ Performance**: Optimized processing and response times
+- **🎯 Accuracy**: Improved trend identification and prediction
+
+**[📋 View Complete Changelog →](https://github.com/EloiRamos/crewai-starter/commits/main)**
 </div>
