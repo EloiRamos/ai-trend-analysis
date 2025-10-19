@@ -98,13 +98,23 @@ Our most recent analysis identifies **Agentic AI Systems** as the next major tre
 
 ### 🎯 Sample Research Tasks
 
-| Task               | Description                                        | Output Format                  |
-| ------------------ | -------------------------------------------------- | ------------------------------ |
-| **AI Trends**      | "Identify the next big trend in AI"                | 5-paragraph strategic analysis |
-| **Technology**     | "Analyze emerging quantum computing technologies"  | Technical deep-dive report     |
-| **Sustainability** | "Research breakthroughs in sustainable technology" | Innovation assessment          |
-| **Future Work**    | "Investigate future of human-AI collaboration"     | Collaboration framework        |
-| **Innovation**     | "Explore cutting-edge robotics developments"       | Technology roadmap             |
+| Task                   | Description                                                         | Output Format                  |
+| ---------------------- | ------------------------------------------------------------------- | ------------------------------ |
+| **AI Trends**          | "Identify the next big trend in AI"                                 | 5-paragraph strategic analysis |
+| **Technology**         | "Analyze emerging quantum computing technologies"                   | Technical deep-dive report     |
+| **Sustainability**     | "Research breakthroughs in sustainable technology"                  | Innovation assessment          |
+| **Future Work**        | "Investigate future of human-AI collaboration"                      | Collaboration framework        |
+| **Innovation**         | "Explore cutting-edge robotics developments"                        | Technology roadmap             |
+| **Multimodal AI**      | "Analyze the latest breakthroughs in multimodal AI models"          | Cross-modal analysis report    |
+| **AI Agents**          | "Research how enterprises are adopting AI agents in production"     | Enterprise adoption study      |
+| **LLM Economics**      | "Investigate cost optimization strategies for LLM API usage"        | Cost-benefit analysis          |
+| **RAG Applications**   | "Explore real-world applications of retrieval-augmented generation" | Implementation case studies    |
+| **Prompt Engineering** | "Study the evolution of prompt engineering best practices"          | Methodology evolution report   |
+| **AI Security**        | "Analyze security vulnerabilities in deployed LLM systems"          | Security assessment framework  |
+| **Open Source AI**     | "Research open-source alternatives to proprietary LLMs"             | Alternative evaluation matrix  |
+| **AI Measurement**     | "Investigate how companies are measuring AI model performance"      | Performance metrics analysis   |
+| **Model Tuning**       | "Explore the state of AI model fine-tuning techniques"              | Fine-tuning methodology review |
+| **Agent Frameworks**   | "Research emerging frameworks for building AI agents"               | Framework comparison study     |
 
 ---
 
