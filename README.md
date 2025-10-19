@@ -76,8 +76,8 @@ Our most recent analysis identifies **Agentic AI Systems** as the next major tre
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd crewai_starter
+   git clone https://github.com/EloiRamos/crewai-starter.git
+   cd crewai-starter
    ```
 
 2. **Install dependencies**
